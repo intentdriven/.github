@@ -5,4 +5,4 @@
   </picture>
 </a>
 
-Open source tools for product thinkers. See them at [intentdriven.sh](https://intentdriven.sh/).
+Open source tools for domain experts. See them at [intentdriven.sh](https://intentdriven.sh/).
